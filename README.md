@@ -1,11 +1,11 @@
-# 🎭 Emotion Recognition using CNN
+# Emotion Recognition using CNN
 
 A deep learning project that detects human emotions from facial expressions using a Convolutional Neural Network (CNN).  
 The system performs real-time emotion prediction using a webcam.
 
 ---
 
-## 📌 Features
+##  Features
 - Face detection using OpenCV
 - Emotion classification using CNN
 - Real-time emotion prediction
@@ -13,7 +13,7 @@ The system performs real-time emotion prediction using a webcam.
 
 ---
 
-## 🛠 Technologies Used
+## Technologies Used
 - Python
 - TensorFlow / Keras
 - OpenCV
@@ -22,7 +22,7 @@ The system performs real-time emotion prediction using a webcam.
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 Emotion_recognisation/
 │
@@ -40,7 +40,7 @@ Emotion_recognisation/
 
 ---
 
-## ▶ How to Run
+## How to Run
 
 1️⃣ Install dependencies:
 
@@ -53,12 +53,12 @@ python src/webcam_app.py
 
 ---
 
-## 📊 Dataset
+## Dataset
 FER2013 dataset (not included due to size)
 
 ---
 
-## 🧠 Model
+## Model
 The CNN model was trained to classify facial expressions into the following emotions:
 - Angry
 - Disgust
@@ -70,5 +70,5 @@ The CNN model was trained to classify facial expressions into the following emot
 
 ---
 
-## 👩‍💻 Author
-Ramya
+## Author
+Munaga Ramya
